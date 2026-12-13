@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": null,
-  "buildCommand": "node -e \"const f=require('fs');f.mkdirSync('dist',{recursive:true});f.copyFileSync('index.html','dist/index.html')\"",
-  "outputDirectory": "dist",
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public",
   "headers": [
     {
       "source": "/(.*)",
