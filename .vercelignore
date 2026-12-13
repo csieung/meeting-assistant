@@ -1,10 +1,7 @@
-/*
-!/public/
-!/public/**
-!/build.mjs
-!/vercel.json
+desktop
+README.md
 .env*
-.homes/
-.speech/
+.homes
+.speech
 *.zip
 
