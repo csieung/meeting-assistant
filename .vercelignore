@@ -1,0 +1,8 @@
+desktop/
+README.md
+.git/
+.env*
+.homes/
+.speech/
+*.zip
+

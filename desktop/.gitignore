@@ -1,0 +1,14 @@
+.speech/
+__pycache__/
+.env
+.env.*
+.venv/
+node_modules/
+.DS_Store
+.homes/
+conversations/
+schedule/
+archive/
+# 엔진이 작업 폴더에 만든 파일. 남기고 싶은 폴더가 생기면 여기서 뺀다.
+workspace/*
+!workspace/.gitkeep
