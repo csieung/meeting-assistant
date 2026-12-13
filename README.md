@@ -20,9 +20,9 @@ Chrome 또는 Edge에서 마이크만 사용하거나, Zoom 공유 오디오와 
 
 ## 실행 및 배포
 
-웹 소스는 `public/index.html` 한 파일입니다. 저장소 루트에서 `python -m http.server 8080 --bind 127.0.0.1 --directory public`을 실행한 뒤 http://127.0.0.1:8080 에 접속합니다. 실제 웹 배포에는 HTTPS가 필요합니다.
+웹 소스는 `public` 폴더에 있습니다. 저장소 루트에서 `python -m http.server 8080 --bind 127.0.0.1 --directory public`을 실행한 뒤 http://127.0.0.1:8080 에 접속합니다. 실제 웹 배포에는 HTTPS가 필요합니다.
 
-Vercel에서 저장소 루트(`./`)를 연결하고 Framework Preset은 Other를 선택합니다. 설치와 빌드 명령은 비워 두세요. `vercel.json`이 `public` 폴더만 정적 사이트로 배포합니다. 환경변수나 로그인 파일은 필요 없습니다.
+Vercel에서 저장소 루트(`./`)를 연결하고 Framework Preset은 Other를 선택합니다. 대시보드에서 명령을 따로 입력할 필요가 없습니다. `vercel.json`에 지정한 `node build.mjs`가 HTML과 연결된 웹 파일 6개를 점검하고 `dist` 폴더에 담습니다. 환경변수나 로그인 파일은 필요 없습니다.
 
 ## PC 설치판
 

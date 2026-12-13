@@ -1,6 +1,8 @@
-desktop/
-README.md
-.git/
+/*
+!/public/
+!/public/**
+!/build.mjs
+!/vercel.json
 .env*
 .homes/
 .speech/
