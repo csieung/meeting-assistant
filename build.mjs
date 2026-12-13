@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
-const output = join(process.cwd(), "dist");
+const output = join(root, "dist");
 const files = ["index.html", "style.css", "browser.js", "meeting.js", "recorder.js", "review.js"];
 const page = readFileSync(join(root, "public", "index.html"), "utf8");
 if (!page.includes('id="rec-start"') || !page.includes('id="analyze"')) {
